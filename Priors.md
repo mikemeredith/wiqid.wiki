@@ -16,7 +16,7 @@ The criteria for prior selection are (1) they work, (2) they are acceptable to s
 
 (1) The 'work' criterion involves issues of convergence and autocorrelation, over a range of different data sets.
 
-Workable priors do not give wierd posteriors. For example, the broad Cauchy prior recommended by Gelman et al (2008) for logistic regression when transformed to a probability puts most weight close to 0 and 1; applied to _coupled_ logistic expressions (eg, for occupancy and detection), this gives bimodal posteriors with spikes at 0 or 1 as well as a hump where we would expect it.
+Workable priors do not give wierd posteriors. For example, the broad Cauchy prior recommended by Gelman et al (2008) for logistic regression when transformed to a probability puts most weight close to 0 and 1; applied to _coupled_ logistic expressions (eg, for occupancy and detection), this gives bimodal posteriors with spikes at 0 or 1 as well as a hump where we would expect it. See Kéry & Schaub (2012) p.186.
 
 (2) Acceptable priors will generally be more or less 'uniform', though on what scale is moot. For example, a Uniform(1, 1) prior for a relative frequency corresponds approximately to logit-normal prior with SD = 1.8. To be safe, I'll use the priors which appear in the literature and the standard text books, such as Kruschke (2011), Royle & Dorazio (2008), and Kéry and Schaub (2012).
 
@@ -28,7 +28,7 @@ Gelman, A., Jakulin, A., Pittau, M.G., & Su, Y.-S. (2008) A weakly informative d
 
 Gimenez, O., Morgan, B.J.T., & Brooks, S.P. (2009). Weak identifiability in models for mark-recapture-recovery data. In _Modeling demographic processes in marked populations_ (eds D.L. Thomson, E.G. Cooch & M.J. Conroy), pp. 1055-1068. Springer.
 
-Kéry, M. & Schaub, M. (2011) _Bayesian population analysis using WinBUGS_ Academic Press.
+Kéry, M. & Schaub, M. (2012) _Bayesian population analysis using WinBUGS_ Academic Press.
 
 Kruschke, J.K. (2011) _Doing Bayesian data analysis: a tutorial with R and BUGS_ Elsevier, Amsterdam etc.
 
