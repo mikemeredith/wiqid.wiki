@@ -8,7 +8,7 @@ If all goes well, the data dominates and priors are unimportant. But with small 
 
 Obviously, the prior specifications should be in the documentation, with explanations of why they were chosen (which will usually come down to a couple of references to the literature). Fine in theory, but what does a "Cauchy prior with centre 0 and scale 10" look like?
 
-It's easy to produce MCMC chains corresponding to the priors (Kruscke 2011 p414) for functions which make use of JAGS; not so easy for those coded in R. Many of these functions now have an argument 'doPriorsOnly' to generate MCMC chains from the priors. These chains could be compared with the posteriors to estimate prior/posterior overlap (Gimenez et al 2009).
+It's easy to produce MCMC chains corresponding to the priors (Kruscke 2011 p414) for functions which make use of JAGS; not so easy for those coded in R. Many of these functions now have an argument `doPriorsOnly` to generate MCMC chains from the priors. These chains could be compared with the posteriors to estimate prior/posterior overlap (Gimenez et al 2009).
 
 ## Choice of priors
 
