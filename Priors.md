@@ -1,6 +1,6 @@
 # Choice of priors in Quick and Dirty MCMC functions
 
-Priors are fundamental to the Bayesian philosophy. One of the Dirty aspects of wiqid is that users cannot choose their priors, and they're stuck with the ones that I choose. Hence a responsibility (a) to choose defensible priors and (b) to tell the user what priors are used.
+Priors are fundamental to the Bayesian philosophy. Most of the functions in wiqid now allow the user to choose their own priors. For a few, they're still stuck with the priors I choose; that's one of the Dirty aspects of wiqid. Even when users can set their own priors, they will often use the defaults I provide. Hence a responsibility (a) to choose defensible priors as the defaults and (b) to tell the user what priors are used.
 
 If all goes well, the data dominates and priors are unimportant. But with small data sets or highly-parameterized models, where parameters may be weakly identifiable if at all, the posterior is dominated by the prior.
 
@@ -8,7 +8,7 @@ If all goes well, the data dominates and priors are unimportant. But with small 
 
 Obviously, the prior specifications should be in the documentation, with explanations of why they were chosen (which will usually come down to a couple of references to the literature). Fine in theory, but what does a "Cauchy prior with centre 0 and scale 10" look like?
 
-It's easy to produce MCMC chains corresponding to the priors (Kruscke 2011 p414). In principle. Simply omit the response variable from the data passed to JAGS. I'd need to try this and make sure it works reliably, but an argument could be added to the MCMC functions to generate MCMC chains from the priors, or the possibility of setting the response variable (usually a detection history matrix) to `NULL`. These chains could be compared to estimate prior/posterior overlap (Gimenez et al 2009).
+It's easy to produce MCMC chains corresponding to the priors (Kruscke 2011 p414) for functions which make use of JAGS; not so easy for those coded in R. Many of these functions now have an argument 'doPriorsOnly' to generate MCMC chains from the priors. These chains could be compared with the posteriors to estimate prior/posterior overlap (Gimenez et al 2009).
 
 ## Choice of priors
 
